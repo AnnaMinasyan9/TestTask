@@ -1,0 +1,12 @@
+export const Colors = {
+    PRIMARY: '#000000',
+    PRIMARY_LIGHT: '#0F0F0F',
+    SECONDARY: '#FFFFFF',
+    ORANGE: '#FE5900',
+    ORANGE_LIGHT: '#FF9332',
+    ORANGE_DARK: '#993300',
+    GRAY: '#B3B3B3',
+    GREY_LIGHT:"#616161",
+    GREY_LIGHT2:"#AEAEAE",
+    ACCENT: '#FF0000',
+}
